@@ -1,0 +1,15 @@
+name: ltcodes
+version: 1.0.0
+
+description: |
+  Checks Lithuanian personal codes, company codes, VAT numbers and IBANs
+
+authors:
+  - Justas Arbatauskis
+
+crystal: ">= 1.0.0, < 2.0.0"
+
+license: MIT
+
+homepage: https://kokybiskasvetaine.lt/
+repository: https://github.com/ello-lithuania/ltcodes.cr
